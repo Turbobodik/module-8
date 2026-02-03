@@ -1,0 +1,30 @@
+{
+  "name": "multi-sig-wallet",
+  "version": "1.0.0",
+  "description": "A secure multi-signature wallet contract for Optimism Sepolia",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network optimismSepolia",
+    "node": "hardhat node"
+  },
+  "keywords": [
+    "multi-sig",
+    "wallet",
+    "solidity",
+    "optimism",
+    "defi"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
